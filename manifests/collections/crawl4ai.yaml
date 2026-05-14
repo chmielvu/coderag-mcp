@@ -1,0 +1,69 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: crawl4ai
+  displayName: Crawl4AI Examples
+  description: |
+    Web crawling and data extraction examples from Crawl4AI.
+    Covers async crawling, JavaScript execution, and browser optimization.
+  labels:
+    vendor: unclecode
+    framework: crawl4ai
+    language: python
+    category: retrieval
+  annotations:
+    coderag.io/trust-tier: community
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: unclecode/crawl4ai
+
+spec:
+  defaults:
+    vendor: unclecode
+    framework: crawl4ai
+    language: python
+    trust_tier: community
+    source_kind: example
+
+  sources:
+    - name: amazon-product-extraction
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/main/docs/examples/amazon_product_extraction_direct_url.py
+      domain: retrieval
+      subdomain: search
+      topics:
+        - bm25
+        - fts
+      description: Product extraction from Amazon
+
+    - name: amazon-extraction-with-hooks
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/main/docs/examples/amazon_product_extraction_using_hooks.py
+      domain: retrieval
+      subdomain: search
+      topics:
+        - bm25
+        - fts
+      description: Product extraction using hooks
+
+    - name: amazon-extraction-with-js
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/main/docs/examples/amazon_product_extraction_using_use_javascript.py
+      domain: retrieval
+      subdomain: search
+      topics:
+        - bm25
+        - fts
+      description: Product extraction with JavaScript execution
+
+    - name: async-multiple-urls
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/main/docs/examples/async_webcrawler_multiple_urls_example.py
+      domain: retrieval
+      subdomain: search
+      topics:
+        - bm25
+      description: Async crawling multiple URLs
+
+    - name: browser-optimization
+      url: https://raw.githubusercontent.com/unclecode/crawl4ai/main/docs/examples/browser_optimization_example.py
+      domain: retrieval
+      subdomain: search
+      topics:
+        - bm25
+      description: Browser optimization techniques

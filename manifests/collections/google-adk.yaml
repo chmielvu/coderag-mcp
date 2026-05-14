@@ -1,0 +1,71 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: google-adk
+  displayName: Google ADK Examples
+  description: |
+    Agent Development Kit (ADK) examples from Google.
+    Covers RAG agents, academic research agents, and multi-agent systems.
+  labels:
+    vendor: google
+    framework: adk
+    language: python
+    category: agent-systems
+  annotations:
+    coderag.io/trust-tier: official
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: google/adk-samples
+
+spec:
+  defaults:
+    vendor: google
+    framework: adk
+    language: python
+    trust_tier: official
+    source_kind: example
+
+  sources:
+    - name: rag-agent
+      url: https://raw.githubusercontent.com/google/adk-samples/main/python/agents/RAG/rag/agent.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: RAG agent implementation
+
+    - name: rag-prompts
+      url: https://raw.githubusercontent.com/google/adk-samples/main/python/agents/RAG/rag/prompts.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: RAG agent prompts
+
+    - name: academic-research-agent
+      url: https://raw.githubusercontent.com/google/adk-samples/main/python/agents/academic-research/academic_research/agent.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Academic research agent
+
+    - name: academic-research-prompt
+      url: https://raw.githubusercontent.com/google/adk-samples/main/python/agents/academic-research/academic_research/prompt.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Academic research agent prompt
+
+    - name: academic-newresearch-agent
+      url: https://raw.githubusercontent.com/google/adk-samples/main/python/agents/academic-research/academic_research/sub_agents/academic_newresearch/agent.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Academic new research sub-agent

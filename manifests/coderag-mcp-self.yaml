@@ -1,0 +1,278 @@
+# CodeRAG MCP - Self-indexing manifest
+# Simple format for ingest_sources()
+
+sources:
+  - name: coderag-mcp-init
+    path: src/coderag_mcp/__init__.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+      - code-indexing
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-server
+    path: src/coderag_mcp/server.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+      - mcp
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-service
+    path: src/coderag_mcp/service.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+      - hybrid-search
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-store
+    path: src/coderag_mcp/store.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+      - schema-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-chunking
+    path: src/coderag_mcp/chunking.py
+    domain: data
+    subdomain: chunking
+    topics:
+      - code-chunking
+      - ast-parsing
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-embeddings
+    path: src/coderag_mcp/embeddings.py
+    domain: retrieval
+    subdomain: embeddings
+    topics:
+      - code-embeddings
+      - voyage-ai
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-rerankers
+    path: src/coderag_mcp/rerankers.py
+    domain: retrieval
+    subdomain: reranking
+    topics:
+      - cross-encoders
+      - result-fusion
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-retrieval
+    path: src/coderag_mcp/retrieval.py
+    domain: retrieval
+    subdomain: search
+    topics:
+      - hybrid-search
+      - bm25
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-taxonomy
+    path: src/coderag_mcp/taxonomy.py
+    domain: data
+    subdomain: ingestion
+    topics:
+      - manifest-design
+      - source-curation
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-config
+    path: src/coderag_mcp/config.py
+    domain: data
+    subdomain: ingestion
+    topics:
+      - schema-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-models
+    path: src/coderag_mcp/models.py
+    domain: data
+    subdomain: ingestion
+    topics:
+      - schema-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-utils
+    path: src/coderag_mcp/utils.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-catalog
+    path: src/coderag_mcp/catalog.py
+    domain: data
+    subdomain: ingestion
+    topics:
+      - manifest-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-sources
+    path: src/coderag_mcp/sources.py
+    domain: data
+    subdomain: ingestion
+    topics:
+      - source-curation
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-cli
+    path: src/coderag_mcp/cli.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-prompts
+    path: src/coderag_mcp/prompts.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-jobs
+    path: src/coderag_mcp/jobs.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-middleware
+    path: src/coderag_mcp/middleware.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-observability
+    path: src/coderag_mcp/observability.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-inspection
+    path: src/coderag_mcp/inspection.py
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-evaluation
+    path: src/coderag_mcp/evaluation.py
+    domain: data
+    subdomain: evaluation
+    topics:
+      - ragas
+      - retrieval-eval
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+
+  - name: coderag-mcp-storage
+    path: src/coderag_mcp/storage.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics:
+      - lancedb
+      - schema-design
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python

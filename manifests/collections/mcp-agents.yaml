@@ -1,0 +1,80 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: mcp-agents
+  displayName: MCP AI Agent Examples
+  description: |
+    MCP (Model Context Protocol) agent examples from Shubhamsaboo/awesome-llm-apps.
+    Covers browser automation, GitHub integration, and tool routing.
+  labels:
+    vendor: shubhamsaboo
+    framework: agno
+    language: python
+    category: agent-systems
+  annotations:
+    coderag.io/trust-tier: community
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: Shubhamsaboo/awesome-llm-apps
+
+spec:
+  defaults:
+    vendor: shubhamsaboo
+    framework: agno
+    language: python
+    trust_tier: community
+    source_kind: repo
+
+  sources:
+    - name: browser-mcp-agent
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/browser_mcp_agent/main.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: Browser automation MCP agent
+
+    - name: github-mcp-agent
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/github_mcp_agent/github_agent.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: GitHub integration MCP agent
+
+    - name: multi-mcp-agent
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/multi_mcp_agent/multi_mcp_agent.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: Multi-MCP agent system
+
+    - name: multi-mcp-router
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/multi_mcp_agent_router/agent_forge.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: MCP agent router
+
+    - name: notion-mcp-agent
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/notion_mcp_agent/notion_mcp_agent.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: Notion integration MCP agent
+
+    - name: travel-planner-team
+      url: https://raw.githubusercontent.com/Shubhamsaboo/awesome-llm-apps/main/mcp_ai_agents/ai_travel_planner_mcp_agent_team/app.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: Travel planning multi-agent team

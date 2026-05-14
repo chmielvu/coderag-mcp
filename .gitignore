@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+pytestdebug.log
+test-results/
+
+# LanceDB data
+.coderag_db/
+lancedb_data/
+
+# Observability/logs
+.coderag_observability/
+*.log
+
+# Agent/CLI artifacts
+.agent/
+.claude/
+.serena/
+
+# Temporary files
+*.tmp
+*.temp
+nul
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lock files (keep uv.lock for reproducibility)
+# uv.lock - keep this

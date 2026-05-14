@@ -1,0 +1,207 @@
+# RAG Examples Collection - External GitHub sources
+# Curated RAG/Agent examples from high-quality repositories
+
+sources:
+  # === LightRAG Examples (HKUDS) - GraphRAG ===
+  - name: lightrag-examples
+    url: https://github.com/HKUDS/LightRAG/tree/main/examples
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - graphrag
+      - multiagent
+    source_kind: repo
+    trust_tier: credible
+    vendor: HKUDS
+    framework: lightrag
+    language: python
+
+  # === RAG Techniques (NirDiamant) - Comprehensive RAG patterns ===
+  - name: rag-techniques-notebooks
+    url: https://github.com/NirDiamant/RAG_Techniques/tree/main/all_rag_techniques
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - corrective-rag
+      - self-rag
+      - graphrag
+      - hybrid-search
+      - reranking
+      - chunking
+      - query-rewriting
+    source_kind: cookbook
+    trust_tier: credible
+    vendor: NirDiamant
+    framework: langchain
+    language: python
+
+  - name: rag-techniques-scripts
+    url: https://github.com/NirDiamant/RAG_Techniques/tree/main/all_rag_techniques_runnable_scripts
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - corrective-rag
+      - self-rag
+      - graphrag
+      - hybrid-search
+      - reranking
+      - chunking
+    source_kind: repo
+    trust_tier: credible
+    vendor: NirDiamant
+    framework: langchain
+    language: python
+
+  # === NVIDIA AI Blueprints - Production RAG ===
+  - name: nvidia-rag-src
+    url: https://github.com/NVIDIA-AI-Blueprints/rag/tree/main/src
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - production-rag
+      - nvidia-ai
+    source_kind: repo
+    trust_tier: official
+    vendor: NVIDIA
+    framework: nvidia-rag
+    language: python
+
+  - name: nvidia-rag-react-agent
+    url: https://github.com/NVIDIA-AI-Blueprints/rag/tree/main/examples/rag_react_agent
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - react-agent
+      - tool-calling
+    source_kind: repo
+    trust_tier: official
+    vendor: NVIDIA
+    framework: nvidia-rag
+    language: python
+
+  - name: nvidia-rag-event-ingest
+    url: https://github.com/NVIDIA-AI-Blueprints/rag/tree/main/examples/rag_event_ingest
+    domain: data
+    subdomain: ingestion
+    topics:
+      - streaming-ingest
+      - kafka
+    source_kind: repo
+    trust_tier: official
+    vendor: NVIDIA
+    framework: nvidia-rag
+    language: python
+
+  - name: nvidia-rag-mcp
+    url: https://github.com/NVIDIA-AI-Blueprints/rag/tree/main/examples/nvidia_rag_mcp
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+      - tool-routing
+    source_kind: repo
+    trust_tier: official
+    vendor: NVIDIA
+    framework: nvidia-rag
+    language: python
+
+  - name: nvidia-rag-notebooks
+    url: https://github.com/NVIDIA-AI-Blueprints/rag/tree/main/notebooks
+    domain: data
+    subdomain: evaluation
+    topics:
+      - ragas
+      - retrieval-eval
+    source_kind: notebook
+    trust_tier: official
+    vendor: NVIDIA
+    framework: nvidia-rag
+    language: python
+
+  # === LangChain RAG from Scratch - Tutorial ===
+  - name: langchain-rag-scratch
+    url: https://github.com/langchain-ai/rag-from-scratch
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - tutorial
+      - rag-basics
+    source_kind: notebook
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langchain
+    language: python
+
+  # === Awesome LLM Apps - Starter Agents ===
+  - name: awesome-starter-agents
+    url: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/starter_ai_agents
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - starter-agents
+      - multimodal
+    source_kind: repo
+    trust_tier: community
+    vendor: Shubhamsaboo
+    framework: openai-sdk
+    language: python
+
+  # === Awesome LLM Apps - RAG Tutorials ===
+  - name: awesome-rag-tutorials
+    url: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - agentic-rag
+      - corrective-rag
+      - hybrid-search
+      - local-rag
+      - multimodal-rag
+    source_kind: cookbook
+    trust_tier: community
+    vendor: Shubhamsaboo
+    framework: openai-sdk
+    language: python
+
+  # === Awesome LLM Apps - Advanced LLM ===
+  - name: awesome-advanced-llm
+    url: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_llm_apps
+    domain: models
+    subdomain: prompting
+    topics:
+      - finetuning
+      - memory
+      - optimization
+    source_kind: repo
+    trust_tier: community
+    vendor: Shubhamsaboo
+    framework: openai-sdk
+    language: python
+
+  # === Awesome LLM Apps - Advanced Agents ===
+  - name: awesome-advanced-agents
+    url: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/advanced_ai_agents
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - multiagent
+      - autonomous-agents
+    source_kind: repo
+    trust_tier: community
+    vendor: Shubhamsaboo
+    framework: openai-sdk
+    language: python
+
+  # === Awesome LLM Apps - Framework Crash Course ===
+  - name: awesome-framework-crash-course
+    url: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/ai_agent_framework_crash_course
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - google-adk
+      - openai-sdk
+    source_kind: tutorial
+    trust_tier: community
+    vendor: Shubhamsaboo
+    framework: multi
+    language: python

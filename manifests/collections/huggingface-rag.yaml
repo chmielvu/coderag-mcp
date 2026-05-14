@@ -1,0 +1,98 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: huggingface-rag
+  displayName: HuggingFace RAG Examples
+  description: |
+    RAG (Retrieval Augmented Generation) examples from HuggingFace.
+    Includes AI Blueprint, Cookbook, and advanced RAG techniques.
+  labels:
+    vendor: huggingface
+    framework: transformers
+    language: python
+    category: retrieval
+  annotations:
+    coderag.io/trust-tier: official
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: huggingface/transformers
+
+spec:
+  defaults:
+    vendor: huggingface
+    framework: transformers
+    language: python
+    trust_tier: official
+    source_kind: notebook
+
+  sources:
+    - name: ai-blueprint-augment
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/ai-blueprint-main/rag/augment.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: RAG augmentation pipeline
+
+    - name: ai-blueprint-generate
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/ai-blueprint-main/rag/generate.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: RAG generation pipeline
+
+    - name: advanced-rag
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/advanced_rag.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: Advanced RAG techniques
+
+    - name: rag-evaluation
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/rag_evaluation.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: RAG evaluation methods
+
+    - name: rag-with-hf-milvus
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/rag_with_hf_and_milvus.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: RAG with HuggingFace and Milvus
+
+    - name: rag-with-knowledge-graphs
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/rag_with_knowledge_graphs_neo4j.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: RAG with knowledge graphs
+
+    - name: vector-search-hub-backend
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/vector_search_with_hub_as_backend.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: Vector search with HuggingFace Hub
+
+    - name: semantic-cache-chroma
+      path: C:/Users/Jan/CLI/.MLAI/transformers_kb/cookbook-main/notebooks/en/semantic_cache_chroma_vector_database.ipynb
+      domain: retrieval
+      subdomain: rag
+      topics:
+        - citation-grounding
+        - hybrid-search
+      description: Semantic caching with ChromaDB

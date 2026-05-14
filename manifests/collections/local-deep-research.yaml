@@ -1,0 +1,116 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: local-deep-research
+  displayName: Local Deep Research Framework
+  description: |
+    Local deep research framework for coding agents.
+    Covers search strategies, evidence evaluation, and query generation.
+  labels:
+    vendor: local-deep-research
+    framework: ldr
+    language: python
+    category: agent-systems
+  annotations:
+    coderag.io/trust-tier: credible
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: local-deep-research/local-deep-research
+
+spec:
+  defaults:
+    vendor: local-deep-research
+    framework: ldr
+    language: python
+    trust_tier: credible
+    source_kind: library
+
+  sources:
+    - name: citation-handler
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/citation_handler.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Citation handling for grounded generation
+
+    - name: constants
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/constants.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Framework constants
+
+    - name: report-generator
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/report_generator.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Report generation module
+
+    - name: search-system
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/search_system.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Main search system implementation
+
+    - name: search-system-factory
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/search_system_factory.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Factory for creating search systems
+
+    - name: standard-strategy
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/advanced_search_system/strategies/standard_strategy.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Standard search strategy
+
+    - name: dual-confidence-strategy
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/advanced_search_system/strategies/dual_confidence_strategy.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Dual confidence evaluation strategy
+
+    - name: parallel-search-strategy
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/advanced_search_system/strategies/parallel_search_strategy.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Parallel search strategy
+
+    - name: evidence-evaluator
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/advanced_search_system/evidence/evaluator.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Evidence evaluation module
+
+    - name: adaptive-query-generator
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/local-deep-research-main/local-deep-research-main/src/local_deep_research/advanced_search_system/query_generation/adaptive_query_generator.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+        - grounded-generation
+      description: Adaptive query generation

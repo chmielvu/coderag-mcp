@@ -1,0 +1,102 @@
+[
+  {
+    "query": "smolagents RAG with chromadb",
+    "filters": {},
+    "expected_document_ids": [
+      "18477ba13f92121a"
+    ],
+    "expected_chunk_ids": [
+      "4fa226241fdbb571"
+    ]
+  },
+  {
+    "query": "agent from any llm",
+    "filters": {},
+    "expected_document_ids": [
+      "996df81596738ba9"
+    ],
+    "expected_chunk_ids": [
+      "148fcd5446ace794"
+    ]
+  },
+  {
+    "query": "multi llm agent",
+    "filters": {},
+    "expected_document_ids": [
+      "83206e4c0f1a199a"
+    ],
+    "expected_chunk_ids": [
+      "4b58ea8157950769"
+    ]
+  },
+  {
+    "query": "gradio ui",
+    "filters": {},
+    "expected_document_ids": [
+      "7c3a2a2ebeabc377"
+    ],
+    "expected_chunk_ids": [
+      "1990421469d5bb5d"
+    ]
+  },
+  {
+    "query": "plan customization",
+    "filters": {},
+    "expected_document_ids": [
+      "84b032f76c3518cd"
+    ],
+    "expected_chunk_ids": [
+      "c2ccf9e18ec0e5d0"
+    ]
+  },
+  {
+    "query": "open deep research",
+    "filters": {},
+    "expected_document_ids": [
+      "037fdc97a174efa6"
+    ],
+    "expected_chunk_ids": [
+      "de0793450a1478c4"
+    ]
+  },
+  {
+    "query": "smolagents MCP server",
+    "filters": {},
+    "expected_document_ids": [
+      "079f8ab50fbca248"
+    ],
+    "expected_chunk_ids": [
+      "fe3c041206a85c6a"
+    ]
+  },
+  {
+    "query": "smolagents benchmark",
+    "filters": {},
+    "expected_document_ids": [
+      "aeeb25bff7f695f0"
+    ],
+    "expected_chunk_ids": [
+      "a66cc32b75141bbf"
+    ]
+  },
+  {
+    "query": "async agent",
+    "filters": {},
+    "expected_document_ids": [
+      "5e0e8fdfbcc24ab5"
+    ],
+    "expected_chunk_ids": [
+      "a31eb487b6be5e95"
+    ]
+  },
+  {
+    "query": "text to sql",
+    "filters": {},
+    "expected_document_ids": [
+      "bf99c60f1233fa01"
+    ],
+    "expected_chunk_ids": [
+      "9cb5c41768f3f985"
+    ]
+  }
+]

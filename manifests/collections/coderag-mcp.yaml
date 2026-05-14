@@ -1,0 +1,249 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: coderag-mcp
+  description: Source code collection for coderag-mcp
+  createdAt: '2026-05-13'
+spec:
+  defaults:
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  sources:
+  - name: coderag-mcp---init--
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\__init__.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: &id001
+    - rag
+    - hybrid-search
+    - lancedb
+    - ast-parsing
+    - code-indexing
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp---main--
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\__main__.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-catalog
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\catalog.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-chunking
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\chunking.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-cli
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\cli.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-config
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\config.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-embeddings
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\embeddings.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-evaluation
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\evaluation.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-inspection
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\inspection.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-jobs
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\jobs.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-middleware
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\middleware.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-models
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\models.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-observability
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\observability.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-prompts
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\prompts.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-rerankers
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\rerankers.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-retrieval
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\retrieval.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-server
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\server.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-service
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\service.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-sources
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\sources.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-storage
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\storage.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-store
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\store.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-taxonomy
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\taxonomy.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python
+  - name: coderag-mcp-utils
+    path: C:\Users\Jan\Documents\GitHub\1Agents1\.CLI\coderag-mcp\src\coderag_mcp\utils.py
+    domain: retrieval
+    subdomain: vector-databases
+    topics: *id001
+    source_kind: repo
+    trust_tier: official
+    vendor: coderag
+    framework: fastmcp
+    language: python

@@ -1,0 +1,31 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: test-collection
+  displayName: Test Collection
+  description: Test collection for manifest system validation
+  labels:
+    vendor: test
+    framework: test-framework
+    language: python
+  annotations:
+    coderag.io/trust-tier: experimental
+
+spec:
+  defaults:
+    vendor: test
+    framework: test-framework
+    language: python
+    trust_tier: credible
+    source_kind: notebook
+
+  sources:
+    - name: hybrid-search-example
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Hybrid_search_bm25_lancedb/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - hybrid-search
+        - bm25
+        - lancedb
+      description: BM25 + vector search fusion example

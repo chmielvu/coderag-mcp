@@ -1,0 +1,196 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://coderag.io/schemas/collection.schema.json",
+  "title": "codeRAG Collection Manifest",
+  "description": "A collection of code examples and documentation sources for a specific vendor/framework. Follows Backstage envelope pattern.",
+  "type": "object",
+  "required": ["apiVersion", "kind", "metadata", "spec"],
+  "properties": {
+    "apiVersion": {
+      "type": "string",
+      "enum": ["coderag.io/v1", "coderag.io/v1alpha1"],
+      "description": "API version for schema compatibility and evolution"
+    },
+    "kind": {
+      "type": "string",
+      "enum": ["Collection"],
+      "description": "Entity type - must be 'Collection' for this schema"
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "maxLength": 63,
+          "description": "Unique collection identifier (kebab-case)"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Human-readable collection name"
+        },
+        "description": {
+          "type": "string",
+          "description": "Collection overview and purpose"
+        },
+        "labels": {
+          "type": "object",
+          "properties": {
+            "vendor": {
+              "type": "string",
+              "description": "Vendor or organization name"
+            },
+            "framework": {
+              "type": "string",
+              "description": "Framework or library name"
+            },
+            "language": {
+              "type": "string",
+              "description": "Primary programming language"
+            },
+            "category": {
+              "type": "string",
+              "description": "High-level category (e.g., vector-databases, llm-frameworks)"
+            }
+          },
+          "additionalProperties": false
+        },
+        "annotations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Key-value metadata (e.g., github.com/repo, coderag.io/trust-tier)"
+        }
+      },
+      "additionalProperties": false
+    },
+    "spec": {
+      "type": "object",
+      "required": ["sources"],
+      "properties": {
+        "defaults": {
+          "type": "object",
+          "description": "Default values applied to all sources in this collection (DRY principle)",
+          "properties": {
+            "vendor": {
+              "type": "string"
+            },
+            "framework": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            },
+            "trust_tier": {
+              "type": "string",
+              "enum": ["official", "credible", "community", "experimental"],
+              "description": "Trust level for quality filtering"
+            },
+            "source_kind": {
+              "type": "string",
+              "enum": ["repo", "docs", "notebook", "cookbook", "tutorial"],
+              "description": "Type of source content"
+            }
+          },
+          "additionalProperties": false
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/source"
+          },
+          "description": "List of sources in this collection"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "object",
+      "required": ["name", "domain", "subdomain", "topics"],
+      "oneOf": [
+        {"required": ["url"]},
+        {"required": ["path"]}
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Source identifier (unique within collection)"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Remote source URL (GitHub raw, documentation site, etc.)"
+        },
+        "path": {
+          "type": "string",
+          "description": "Local filesystem path"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "retrieval",
+            "agent-systems",
+            "models",
+            "data",
+            "web-development",
+            "data-science",
+            "testing",
+            "devops",
+            "languages",
+            "security",
+            "mobile",
+            "api-design"
+          ],
+          "description": "Top-level taxonomy domain"
+        },
+        "subdomain": {
+          "type": "string",
+          "description": "Second-level taxonomy subdomain"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "minItems": 1,
+          "description": "Topic tags for filtering (kebab-case)"
+        },
+        "description": {
+          "type": "string",
+          "description": "Source-specific description"
+        },
+        "source_kind": {
+          "type": "string",
+          "enum": ["repo", "docs", "notebook", "cookbook", "tutorial"],
+          "default": "repo",
+          "description": "Type of source content"
+        },
+        "trust_tier": {
+          "type": "string",
+          "enum": ["official", "credible", "community", "experimental"],
+          "default": "credible",
+          "description": "Trust level for quality filtering"
+        },
+        "vendor": {
+          "type": "string",
+          "description": "Override collection-level vendor"
+        },
+        "framework": {
+          "type": "string",
+          "description": "Override collection-level framework"
+        },
+        "language": {
+          "type": "string",
+          "description": "Override collection-level language"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

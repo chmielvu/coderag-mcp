@@ -1,0 +1,525 @@
+{
+  "sources": [
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\agent_from_any_llm.py",
+      "title": "Agent From Any Llm",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "models",
+      "subdomain": "llms",
+      "topics": [
+        "provider-apis",
+        "reasoning-models"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\async_agent\\main.py",
+      "title": "Async Agent / Main",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output",
+        "permissions"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\async_agent\\README.md",
+      "title": "Async Agent",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "markdown",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output",
+        "permissions"
+      ],
+      "source_kind": "docs",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\async_agent\\requirements.txt",
+      "title": "Async Agent / Requirements",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "text",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output",
+        "permissions"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\gradio_ui.py",
+      "title": "Gradio Ui",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\inspect_multiagent_run.py",
+      "title": "Inspect Multiagent Run",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\multi_llm_agent.py",
+      "title": "Multi Llm Agent",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "models",
+      "subdomain": "llms",
+      "topics": [
+        "provider-apis",
+        "reasoning-models"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\multiple_tools.py",
+      "title": "Multiple Tools",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\analysis.ipynb",
+      "title": "Open Deep Research / Analysis",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "notebook",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\app.py",
+      "title": "Open Deep Research / App",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\README.md",
+      "title": "Open Deep Research",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "markdown",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "docs",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\requirements.txt",
+      "title": "Open Deep Research / Requirements",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "text",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\run.py",
+      "title": "Open Deep Research / Run",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\run_gaia.py",
+      "title": "Open Deep Research / Run Gaia",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\cookies.py",
+      "title": "Open Deep Research / Scripts / Cookies",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\gaia_scorer.py",
+      "title": "Open Deep Research / Scripts / Gaia Scorer",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\mdconvert.py",
+      "title": "Open Deep Research / Scripts / Mdconvert",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\reformulator.py",
+      "title": "Open Deep Research / Scripts / Reformulator",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\run_agents.py",
+      "title": "Open Deep Research / Scripts / Run Agents",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\text_inspector_tool.py",
+      "title": "Open Deep Research / Scripts / Text Inspector Tool",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\text_web_browser.py",
+      "title": "Open Deep Research / Scripts / Text Web Browser",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\scripts\\visual_qa.py",
+      "title": "Open Deep Research / Scripts / Visual Qa",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\open_deep_research\\visual_vs_text_browser.ipynb",
+      "title": "Open Deep Research / Visual Vs Text Browser",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "search",
+      "topics": [
+        "query-rewriting",
+        "faceting"
+      ],
+      "source_kind": "notebook",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\plan_customization\\plan_customization.py",
+      "title": "Plan Customization / Plan Customization",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "models",
+      "subdomain": "prompting",
+      "topics": [
+        "prompt-templates",
+        "system-prompts",
+        "guardrails"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\plan_customization\\README.md",
+      "title": "Plan Customization",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "markdown",
+      "domain": "models",
+      "subdomain": "prompting",
+      "topics": [
+        "prompt-templates",
+        "system-prompts",
+        "guardrails"
+      ],
+      "source_kind": "docs",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\rag.py",
+      "title": "Rag",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "rag",
+      "topics": [
+        "graphrag",
+        "hybrid-search",
+        "citation-grounding"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\rag_using_chromadb.py",
+      "title": "Rag Using Chromadb",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "retrieval",
+      "subdomain": "rag",
+      "topics": [
+        "graphrag",
+        "hybrid-search",
+        "citation-grounding"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\sandboxed_execution.py",
+      "title": "Sandboxed Execution",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "permissions"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\server\\main.py",
+      "title": "Server / Main",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "mcp",
+      "topics": [
+        "tool-design",
+        "tool-routing",
+        "resource-design"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\server\\README.md",
+      "title": "Server",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "markdown",
+      "domain": "agent-systems",
+      "subdomain": "mcp",
+      "topics": [
+        "tool-design",
+        "tool-routing",
+        "resource-design"
+      ],
+      "source_kind": "docs",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\smolagents_benchmark\\run.py",
+      "title": "Smolagents Benchmark / Run",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "data",
+      "subdomain": "evaluation",
+      "topics": [
+        "ragas",
+        "retrieval-eval",
+        "gold-datasets"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\smolagents_benchmark\\score.ipynb",
+      "title": "Smolagents Benchmark / Score",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "data",
+      "subdomain": "evaluation",
+      "topics": [
+        "ragas",
+        "retrieval-eval",
+        "gold-datasets"
+      ],
+      "source_kind": "notebook",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\structured_output_tool.py",
+      "title": "Structured Output Tool",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    },
+    {
+      "path": "C:\\Users\\Jan\\Documents\\GitHub\\1Agents1\\materials\\smolagents-main\\examples\\text_to_sql.py",
+      "title": "Text To Sql",
+      "vendor": "huggingface",
+      "framework": "smolagents",
+      "language": "python",
+      "domain": "agent-systems",
+      "subdomain": "tool-calling",
+      "topics": [
+        "function-calling",
+        "structured-output"
+      ],
+      "source_kind": "repo",
+      "trust_tier": "official"
+    }
+  ]
+}

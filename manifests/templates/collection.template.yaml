@@ -1,0 +1,48 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: my-framework
+  displayName: My Framework Examples
+  description: |
+    A brief description of this collection.
+    Explain what framework/vendor it covers and what types of examples are included.
+  labels:
+    vendor: my-vendor
+    framework: my-framework
+    language: python
+    category: my-category
+  annotations:
+    coderag.io/trust-tier: official
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: vendor/framework-examples
+
+spec:
+  # Default values applied to all sources (DRY principle)
+  defaults:
+    vendor: my-vendor
+    framework: my-framework
+    language: python
+    trust_tier: credible
+    source_kind: notebook
+
+  # Source definitions
+  sources:
+    # Example: Remote source
+    - name: my-example
+      url: https://raw.githubusercontent.com/vendor/framework-examples/main/examples/Example.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - hybrid-search
+        - semantic-search
+      description: A brief description of this example
+
+    # Example: Local source
+    # - name: local-example
+    #   path: C:/path/to/local/example.ipynb
+    #   domain: data
+    #   subdomain: chunking
+    #   topics:
+    #     - code-chunking
+    #   source_kind: notebook
+    #   trust_tier: credible

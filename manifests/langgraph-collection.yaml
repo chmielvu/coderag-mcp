@@ -1,0 +1,203 @@
+# LangGraph & Agent Examples Collection - External GitHub sources
+# LangGraph, RAG, and agent patterns from various repositories
+
+sources:
+  # === RAG Reranking Example ===
+  - name: rag-reranking-notebook
+    url: https://github.com/ALucek/rag-reranking/blob/main/reranking.ipynb
+    domain: retrieval
+    subdomain: reranking
+    topics:
+      - cross-encoders
+      - result-fusion
+    source_kind: notebook
+    trust_tier: community
+    vendor: ALucek
+    framework: langchain
+    language: python
+
+  # === Comprehensive RAG Tutorial ===
+  - name: whyashthakker-rag
+    url: https://github.com/whyashthakker/RAG
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - hybrid-search
+      - reranking
+      - evaluation
+    source_kind: repo
+    trust_tier: community
+    vendor: whyashthakker
+    framework: langchain
+    language: python
+
+  # === Google Gemini Fullstack LangGraph ===
+  - name: gemini-fullstack-backend
+    url: https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart/tree/main/backend
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - langgraph
+      - production
+    source_kind: repo
+    trust_tier: official
+    vendor: google-gemini
+    framework: langgraph
+    language: python
+
+  # === LangGraph Examples ===
+  - name: harishneel-langgraph
+    url: https://github.com/harishneel1/langgraph
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - langgraph
+    source_kind: repo
+    trust_tier: community
+    vendor: harishneel1
+    framework: langgraph
+    language: python
+
+  - name: new-langgraph-project
+    url: https://github.com/langchain-ai/new-langgraph-project
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - langgraph
+    source_kind: repo
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  # === LangGraph Course (emarco177) - main branch examples exist ===
+  # Note: project branch paths not accessible via tree URLs
+  # - name: langgraph-course-agentic-rag
+  #   url: https://github.com/emarco177/langgraph-course/tree/project/agentic-rag
+  #   domain: retrieval
+  #   subdomain: rag
+  #   topics: agentic-rag
+  #   source_kind: repo
+  #   trust_tier: community
+  #   vendor: emarco177
+  #   framework: langgraph
+  #   language: python
+
+  # === FastAPI LangGraph Agent Template ===
+  - name: fastapi-langgraph-template
+    url: https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/tree/master/app
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - production
+      - fastapi
+    source_kind: repo
+    trust_tier: community
+    vendor: wassim249
+    framework: langgraph
+    language: python
+
+  # === LangGraph Swarm ===
+  - name: langgraph-swarm-core
+    url: https://github.com/langchain-ai/langgraph-swarm-py/tree/main/langgraph_swarm
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - swarm
+      - multiagent
+    source_kind: repo
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  - name: langgraph-swarm-examples
+    url: https://github.com/langchain-ai/langgraph-swarm-py/tree/main/examples
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - swarm
+      - multiagent
+    source_kind: cookbook
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  # === LangChain OpenTutorial ===
+  - name: langchain-opentutorial
+    url: https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial
+    domain: retrieval
+    subdomain: rag
+    topics:
+      - tutorial
+    source_kind: repo
+    trust_tier: credible
+    vendor: LangChain-OpenTutorial
+    framework: langchain
+    language: python
+
+  # === React Agent ===
+  - name: langchain-react-agent
+    url: https://github.com/langchain-ai/react-agent/tree/main/src/react_agent
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - react-agent
+    source_kind: repo
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  # === LangGraph MCP Integration ===
+  - name: langgraph-mcp
+    url: https://github.com/esxr/langgraph-mcp/tree/main/src/langgraph_mcp
+    domain: agent-systems
+    subdomain: mcp
+    topics:
+      - tool-design
+      - tool-routing
+    source_kind: repo
+    trust_tier: community
+    vendor: esxr
+    framework: langgraph
+    language: python
+
+  # === LangGraph 101 ===
+  - name: langgraph-101-notebooks
+    url: https://github.com/langchain-ai/langgraph-101/tree/main/notebooks
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - tutorial
+    source_kind: notebook
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  - name: langgraph-101-agents
+    url: https://github.com/langchain-ai/langgraph-101/tree/main/agents
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - tutorial
+    source_kind: repo
+    trust_tier: official
+    vendor: langchain-ai
+    framework: langgraph
+    language: python
+
+  # === CampusX LangGraph Tutorials ===
+  - name: campusx-langgraph-tutorials
+    url: https://github.com/campusx-official/langgraph-tutorials
+    domain: agent-systems
+    subdomain: coding-agents
+    topics:
+      - tutorial
+    source_kind: notebook
+    trust_tier: credible
+    vendor: campusx-official
+    framework: langgraph
+    language: python

@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://coderag.io/schemas/source.schema.json",
+  "title": "codeRAG Source Entry",
+  "description": "A single source entry for code examples or documentation. Can be part of a collection or standalone.",
+  "type": "object",
+  "required": ["name", "domain", "subdomain", "topics"],
+  "oneOf": [
+    {"required": ["url"]},
+    {"required": ["path"]}
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Source identifier (kebab-case)"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Remote source URL (GitHub raw, documentation site, etc.)"
+    },
+    "path": {
+      "type": "string",
+      "description": "Local filesystem path"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "retrieval",
+        "agent-systems",
+        "models",
+        "data",
+        "web-development",
+        "data-science",
+        "testing",
+        "devops",
+        "languages",
+        "security",
+        "mobile",
+        "api-design"
+      ],
+      "description": "Top-level taxonomy domain"
+    },
+    "subdomain": {
+      "type": "string",
+      "description": "Second-level taxonomy subdomain"
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "minItems": 1,
+      "description": "Topic tags for filtering (kebab-case)"
+    },
+    "description": {
+      "type": "string",
+      "description": "Source-specific description"
+    },
+    "source_kind": {
+      "type": "string",
+      "enum": ["repo", "docs", "notebook", "cookbook", "tutorial"],
+      "default": "repo",
+      "description": "Type of source content"
+    },
+    "trust_tier": {
+      "type": "string",
+      "enum": ["official", "credible", "community", "experimental"],
+      "default": "credible",
+      "description": "Trust level for quality filtering"
+    },
+    "vendor": {
+      "type": "string",
+      "description": "Vendor or organization name"
+    },
+    "framework": {
+      "type": "string",
+      "description": "Framework or library name"
+    },
+    "language": {
+      "type": "string",
+      "description": "Primary programming language"
+    }
+  },
+  "additionalProperties": false
+}

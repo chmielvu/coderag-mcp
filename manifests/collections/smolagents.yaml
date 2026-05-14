@@ -1,0 +1,68 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: smolagents
+  displayName: HuggingFace SmolAgents Examples
+  description: |
+    Agent framework examples from HuggingFace SmolAgents.
+    Covers tool calling, multi-agent systems, and coding agents.
+  labels:
+    vendor: huggingface
+    framework: smolagents
+    language: python
+    category: agent-systems
+  annotations:
+    coderag.io/trust-tier: official
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: huggingface/smolagents
+
+spec:
+  defaults:
+    vendor: huggingface
+    framework: smolagents
+    language: python
+    trust_tier: official
+    source_kind: example
+
+  sources:
+    - name: agent-from-any-llm
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/smolagents-main/examples/agent_from_any_llm.py
+      domain: agent-systems
+      subdomain: tool-calling
+      topics:
+        - function-calling
+        - structured-output
+      description: Create agents from any LLM
+
+    - name: gradio-ui
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/smolagents-main/examples/gradio_ui.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+      description: Gradio UI for agents
+
+    - name: inspect-multiagent-run
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/smolagents-main/examples/inspect_multiagent_run.py
+      domain: agent-systems
+      subdomain: coding-agents
+      topics:
+        - retrieval-policy
+      description: Inspect multi-agent execution
+
+    - name: multiple-tools
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/smolagents-main/examples/multiple_tools.py
+      domain: agent-systems
+      subdomain: mcp
+      topics:
+        - tool-design
+        - tool-routing
+      description: Using multiple tools
+
+    - name: multi-llm-agent
+      path: C:/Users/Jan/Documents/GitHub/1Agents1/materials/smolagents-main/examples/multi_llm_agent.py
+      domain: agent-systems
+      subdomain: tool-calling
+      topics:
+        - function-calling
+      description: Agent using multiple LLMs

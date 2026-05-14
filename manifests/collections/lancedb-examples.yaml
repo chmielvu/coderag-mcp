@@ -1,0 +1,98 @@
+apiVersion: coderag.io/v1
+kind: Collection
+metadata:
+  name: lancedb-examples
+  displayName: LanceDB Vector Database Examples
+  description: |
+    Vector database examples from LanceDB vectordb-recipes.
+    Covers RAG patterns, hybrid search, and advanced retrieval techniques.
+  labels:
+    vendor: lancedb
+    framework: lancedb
+    language: python
+    category: retrieval
+  annotations:
+    coderag.io/trust-tier: official
+    coderag.io/last-updated: "2026-05-13"
+    github.com/repo: lancedb/vectordb-recipes
+
+spec:
+  defaults:
+    vendor: lancedb
+    framework: lancedb
+    language: python
+    trust_tier: official
+    source_kind: notebook
+
+  sources:
+    - name: rag-with-hyde
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Advance-RAG-with-HyDE/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: RAG with Hypothetical Document Embeddings
+
+    - name: late-chunking
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Advanced_RAG_Late_Chunking/Late_Chunking_(Chunked_Pooling).ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: Late chunking for better retrieval
+
+    - name: hybrid-search-bm25
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Hybrid_search_bm25_lancedb/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: BM25 + vector hybrid search
+
+    - name: inbuilt-hybrid-search
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Inbuilt-Hybrid-Search/Inbuilt_Hybrid_Search_with_LanceDB.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: Built-in hybrid search
+
+    - name: rag-on-pdf
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/RAG-On-PDF/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: RAG on PDF documents
+
+    - name: rag-reranking
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/RAG_Reranking/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: RAG with reranking
+
+    - name: graphrag
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/Graphrag/main.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: GraphRAG implementation
+
+    - name: colpali-vision-retriever
+      url: https://raw.githubusercontent.com/lancedb/vectordb-recipes/main/examples/ColPali-vision-retriever/colpali.ipynb
+      domain: retrieval
+      subdomain: vector-databases
+      topics:
+        - lancedb
+        - schema-design
+      description: Vision-based document retrieval

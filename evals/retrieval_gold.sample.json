@@ -1,0 +1,18 @@
+[
+  {
+    "query": "GraphRAG hybrid-search with bm25",
+    "filters": {
+      "domain": "retrieval",
+      "subdomain": "rag"
+    },
+    "expected_document_ids": [
+      "replace-after-rebuild"
+    ],
+    "expected_chunk_ids": [
+      "replace-after-rebuild"
+    ],
+    "expected_concepts": [
+      "topic:retrieval-rag:graphrag"
+    ]
+  }
+]
